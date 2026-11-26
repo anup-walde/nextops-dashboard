@@ -3,7 +3,7 @@
 
 A step-by-step guide to build and host the **NextOps Dashboard** on an Azure Ubuntu VM using **Node.js**, **Nginx**, and static hosting under `/var/www/html`.
 
----
+----
 
 ## 1. Open Port 80 in Azure NSG
 
